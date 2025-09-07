@@ -1,12 +1,28 @@
-- 👋 Hi, I’m chala megersa
-- 👀 Fullstack Developer(MERN is my favorite)
-- 👀 I’m interested in the website and mobile development, writing scripts
-- 🌱 I’m currently working as a full-time full-stack developer and Freelancing part-time
-- ✨ Currently Working with and Learning Node, ReactJs/NextJs, and Spring Boot.
-- 💞️ I’m looking to collaborate on open-source projects and open to offers 
-- 📫 you can reach me using this email: chalamegersa5@gmail.com or https://www.linkedin.com/in/chala-megersa-damesa
+# 👋 Hi, I’m Chala Megersa  
 
-<!---
-chalameg/chalameg is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🚀 **Full-Stack Developer | MERN & Beyond**  
+
+I’m passionate about building **scalable, fast, and user-friendly applications** that solve real business problems. From MVPs to production-ready systems, I enjoy turning ideas into working products.  
+
+### 🔧 Tech I Work With  
+- **Frontend:** React.js, Next.js, Tailwind CSS  
+- **Backend:** Node.js, Express.js, Spring Boot  
+- **Database:** MongoDB, PostgreSQL, MySQL  
+- **Other:** REST APIs, System Integrations, AI-powered solutions (LangChain, RAG)  
+
+### 🌱 Currently  
+- Working full-time as a Full-Stack Developer  
+- Freelancing part-time on web app development & integrations  
+- Learning & experimenting with AI-assisted development workflows  
+
+### 🤝 Open To  
+- Collaborating on **open-source projects**  
+- Freelance & contract opportunities  
+
+### 📫 Connect With Me  
+- 🌐 Portfolio: [cmd.et](https://cmd.et) 
+- 📧 Email: **chalamegersa5@gmail.com**  
+- 💼 LinkedIn: [Chala Megersa](https://www.linkedin.com/in/chala-megersa-damesa)
+
+---
+✨ *I treat every project like it’s my own business — let’s build something amazing together!*  
