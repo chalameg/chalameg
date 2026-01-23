@@ -20,7 +20,7 @@ I’m passionate about building **scalable, fast, and user-friendly applications
 - Freelance & contract opportunities  
 
 ### 📫 Connect With Me  
-- 🌐 Portfolio: [cmd.et](https://cmd.et) 
+- 🌐 Portfolio: [cmd](https://chalamd.vercel.app/) 
 - 📧 Email: **chalamegersa5@gmail.com**  
 - 💼 LinkedIn: [Chala Megersa](https://www.linkedin.com/in/chala-megersa-damesa)
 
