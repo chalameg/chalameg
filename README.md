@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Chala Megersa  
 
-🚀 **Full-Stack Developer | MERN & Beyond**  
+🚀 **Full-Stack Engineer | MERN & Beyond**  
 
 I’m passionate about building **scalable, fast, and user-friendly applications** that solve real business problems. From MVPs to production-ready systems, I enjoy turning ideas into working products.  
 
@@ -11,7 +11,7 @@ I’m passionate about building **scalable, fast, and user-friendly applications
 - **Other:** REST APIs, System Integrations, AI-powered solutions (LangChain, RAG)  
 
 ### 🌱 Currently  
-- Working full-time as a Full-Stack Developer  
+- Working full-time as a Full-Stack Engineer  
 - Freelancing part-time on web app development & integrations  
 - Learning & experimenting with AI-assisted development workflows  
 
@@ -20,7 +20,7 @@ I’m passionate about building **scalable, fast, and user-friendly applications
 - Freelance & contract opportunities  
 
 ### 📫 Connect With Me  
-- 🌐 Portfolio: [cmd](https://chalamd.vercel.app/) 
+- 🌐 Portfolio: [cmd](https://chalamegersa.com/) 
 - 📧 Email: **chalamegersa5@gmail.com**  
 - 💼 LinkedIn: [Chala Megersa](https://www.linkedin.com/in/chala-megersa-damesa)
 
